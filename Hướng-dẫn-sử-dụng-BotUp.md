@@ -1,4 +1,4 @@
-[Imgur](https://i.imgur.com/AD2Yvr0.png)
+![](https://i.imgur.com/AD2Yvr0.png)
 
 Chào mừng bạn đến với BotUp.
 
