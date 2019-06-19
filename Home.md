@@ -7,7 +7,7 @@ Chào mừng bạn đến với BotUp.
 
 * `Phù hợp`: Với những bạn làm Marketing, với việc tạo Form thu Lead trên Chatbot và tích hợp Facebook Pixel (tạo chuyển đổi) đồng thời tích hợp Chatbot Messenger để tương tác với người dùng. Giai đoạn này bạn sẽ cần tự thiết kế nhiều hơn.
 
-* `Sẽ chưa phù hợp` : Với những bạn muốn tạo ra ứng dụng có các tính năng cao cấp, hiệu ứng phong phú, tính chi tiết cao cấp, các chức năng phức tạp. Hoặc bạn cần có sẵn các giao diện mẫu để tái sử dụng.
+* `Sẽ chưa phù hợp` : Với những bạn muốn tạo ra ứng dụng có các tính năng cao cấp, hiệu ứng phong phú, các chức năng phức tạp... Hoặc bạn cần có sẵn các giao diện mẫu để tái sử dụng.
 
 ### 2. Lộ trình ngắn hạn (Roadmap)
 
