@@ -49,6 +49,8 @@ Chào mừng bạn đến với BotUp.
 
 * Ví dụ : Model `first_name` là "Tùng", bạn chỉ muốn hiện nút "Xác nhận" với những ai có "first_name" là "Tùng".)
 
-#### 5. Hướng dẫn "Tạo Form thu Lead với Google Sheet".
+#### 5. Hướng dẫn "Tích hợp Facebook Pixel và sử dụng".
 
-#### 6. Hướng dẫn "Tích hợp Chatbot qua API".
+#### 6. Hướng dẫn "Tạo Form thu Lead với Google Sheet".
+
+#### 7. Hướng dẫn "Tích hợp Chatbot qua API".
