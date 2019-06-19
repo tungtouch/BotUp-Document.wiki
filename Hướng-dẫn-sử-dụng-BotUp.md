@@ -85,7 +85,7 @@ Chào mừng bạn đến với BotUp.
 #### Điều kiện hiện Block (**Condition**)
 * `Condition` giúp một block được hiện hoặc ẩn đi trên App thông qua Model. 
 
-* Ví dụ : Model `first_name` là "Tùng", bạn chỉ muốn hiện nút "Xác nhận" với những ai có "first_name" là "Tùng".)
+* Ví dụ : Model `first_name` là "Tùng", bạn chỉ muốn hiện nút "Xác nhận" với những ai có `first_name` là "Tùng".
 
 ### 5. Hướng dẫn "Tích hợp Facebook Pixel và sử dụng".
 
