@@ -5,7 +5,7 @@ Chào mừng bạn đến với BotUp.
 ### 1. Phiên bản hiện tại có gì, làm được gì?
 => Phiên bản hiện tại của BotUp:
 
-* `Phù hợp`: Với những bạn làm Marketing, với việc tạo Form thu Lead trên Chatbot và tích hợp Pixel (Để tạo chuyển đổi) đồng thời tích hợp Chatbot để tương tác với người dùng. Giai đoạn này bạn sẽ cần tự thiết kế nhiều hơn.
+* `Phù hợp`: Với những bạn làm Marketing, với việc tạo Form thu Lead trên Chatbot và tích hợp Facebook Pixel (tạo chuyển đổi) đồng thời tích hợp Chatbot để tương tác với người dùng. Giai đoạn này bạn sẽ cần tự thiết kế nhiều hơn.
 
 * `Sẽ chưa phù hợp` : Với những bạn muốn tạo ra ứng dụng có các tính năng cao cấp, hiệu ứng phong phú, tính chi tiết cao cấp, các chức năng phức tạp. Hoặc bạn cần có sẵn các giao diện mẫu để tái sử dụng.
 
