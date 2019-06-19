@@ -13,9 +13,11 @@ Chào mừng bạn đến với BotUp.
 
 * 20/06 : Khởi động phiên bản đầu tiên 1.0 (Kickstart) 
 
-* 01/07 : Hoàn tất phiên bản 1.0
+* 01/07 : Hoàn tất phiên bản 1.0. (Hoàn thiện các Bugs phát sinh, ra mắt Template với các giao diện được thiết kế sẵn, bổ sung các Blocks)
 
-* 15/07 : Phiên bản doanh nghiệp
+* 15/07 : Bổ sung một số chức năng cao cấp để hỗ trợ xây dựng ứng dụng chuyên sâu hơn. 
+
+* 30/07 : Ra mắt Marketplace - BotUp Community, cùng cộng đồng cùng xây dựng ứng dụng, giao diện...
 
 ### 3. Chức năng
 * Blocks :
