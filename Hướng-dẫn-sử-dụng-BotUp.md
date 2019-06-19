@@ -18,7 +18,7 @@ Chào mừng bạn đến với BotUp.
 #### 3.3 Kết nối API (API)
 * API là cách thức kết nối với máy chủ để lấy xuống/đẩy lên các dữ liệu của ứng dụng.
 
-*Ví dụ : Trước khi hiện giao diện giao hàng bạn sẽ cần lấy xuống thông tin "Tỉnh / Thành phố", quận huyện để người dùng lựa chọn.
+* Ví dụ : Trước khi hiện giao diện giao hàng bạn sẽ cần lấy xuống thông tin "Tỉnh / Thành phố", quận huyện để người dùng lựa chọn.
 
 #### 3.4 Hành động (Action)
 * Action là một kịch bản giúp bạn thực hiện các hành động tuần tự khi người dùng click vào một nút bấm hoặc bất kỳ block nào.
