@@ -60,7 +60,7 @@ Chào mừng bạn đến với BotUp.
 * Advance 
 - [ ] Template
 - [ ] Marketplace 
-- [ ] Multi Languages
+- [ ] Multi Language
  
 ### 4. Khái niệm về Platform BotUp:
 
