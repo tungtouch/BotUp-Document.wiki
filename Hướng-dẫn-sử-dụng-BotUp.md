@@ -68,7 +68,7 @@ Chào mừng bạn đến với BotUp.
 * `Block` gồm những thành phần nhỏ tạo dựng ra 1 App như: Text, Input(ô nhập), Button (nút bấm)..
 
 #### Lưu trữ dữ liệu (**Model**)
-* `Model` là nơi lưu trữ các dữ liệu của người dùng tương tác hoặc dữ liệu của App. Cách sử dụng ấn `{{` để gọi tên biến dữ liệu sau khi tạo.
+* `Model` là nơi lưu trữ các dữ liệu của người dùng tương tác hoặc dữ liệu của App. Cách sử dụng ấn `{` để gọi tên biến dữ liệu sau khi tạo.
 
 * Ví dụ : Khi người dùng chọn 1 sản phẩm Iphone bạn cần lưu lại thông tin Iphone để đến màn hình giao hàng bạn sẽ hiển thị thông tin sản phẩm Iphone mà khách hàng đã chọn.
 
