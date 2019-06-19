@@ -17,6 +17,7 @@ Chào mừng bạn đến với BotUp.
 
 ### 3. Chức năng
 * Blocks :
+
 [x] Column 
 [x] Column 
 [x] Column 
