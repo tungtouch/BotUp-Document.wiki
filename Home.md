@@ -17,7 +17,7 @@ Chào mừng bạn đến với BotUp.
 
 * 15/07 : Bổ sung một số chức năng cao cấp để hỗ trợ xây dựng ứng dụng chuyên nghiệp. Tích hợp Zalo tại Việt Nam.
 
-* 25/07 : Ra mắt Marketplace - BotUp Community (Creator/Developer), cùng cộng đồng cùng xây dựng ứng dụng, giao diện...
+* 25/07 : Ra mắt Marketplace - BotUp Community (Creator/Developer), cùng cộng đồng xây dựng ứng dụng, giao diện...
 
 ### 3. Chức năng
 
