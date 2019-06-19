@@ -5,7 +5,7 @@ Chào mừng bạn đến với BotUp.
 ### 1. Phiên bản hiện tại có gì, làm được gì?
 => Phiên bản hiện tại của BotUp:
 
-* `Phù hợp`: Với những bạn làm Marketing, với việc tạo Form thu Lead trên Chatbot và tích hợp Facebook Pixel (tạo chuyển đổi) đồng thời tích hợp Chatbot để tương tác với người dùng. Giai đoạn này bạn sẽ cần tự thiết kế nhiều hơn.
+* `Phù hợp`: Với những bạn làm Marketing, với việc tạo Form thu Lead trên Chatbot và tích hợp Facebook Pixel (tạo chuyển đổi) đồng thời tích hợp Chatbot Messenger để tương tác với người dùng. Giai đoạn này bạn sẽ cần tự thiết kế nhiều hơn.
 
 * `Sẽ chưa phù hợp` : Với những bạn muốn tạo ra ứng dụng có các tính năng cao cấp, hiệu ứng phong phú, tính chi tiết cao cấp, các chức năng phức tạp. Hoặc bạn cần có sẵn các giao diện mẫu để tái sử dụng.
 
@@ -15,7 +15,7 @@ Chào mừng bạn đến với BotUp.
 
 * 06/07 : Hoàn tất phiên bản 1.0 (Release). (Hoàn thiện các Bugs phát sinh, ra mắt Template với các giao diện được thiết kế sẵn, bổ sung các Blocks). Hỗ trợ đa ngôn ngữ (Tiếng việt, English)
 
-* 15/07 : Bổ sung một số chức năng cao cấp để hỗ trợ xây dựng ứng dụng chuyên nghiệp. 
+* 15/07 : Bổ sung một số chức năng cao cấp để hỗ trợ xây dựng ứng dụng chuyên nghiệp. Tích hợp Zalo tại Việt Nam.
 
 * 30/07 : Ra mắt Marketplace - BotUp Community, cùng cộng đồng cùng xây dựng ứng dụng, giao diện...
 
