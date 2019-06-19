@@ -1,6 +1,6 @@
-![](https://i.imgur.com/AD2Yvr0.png)
-
 Chào mừng bạn đến với BotUp.
+
+![](https://i.imgur.com/AD2Yvr0.png)
 
 ### 1. Phiên bản hiện tại có gì, làm được gì?
 => Phiên bản hiện tại của BotUp:
