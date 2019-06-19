@@ -61,6 +61,7 @@ Chào mừng bạn đến với BotUp.
 - [ ] Template
 - [ ] Marketplace 
 - [ ] Multi Language
+- [ ] Animation
  
 ### 4. Khái niệm về Platform BotUp:
 
