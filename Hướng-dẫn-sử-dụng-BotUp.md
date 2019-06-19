@@ -20,20 +20,48 @@ Chào mừng bạn đến với BotUp.
 * 30/07 : Ra mắt Marketplace - BotUp Community, cùng cộng đồng cùng xây dựng ứng dụng, giao diện...
 
 ### 3. Chức năng
-* Blocks :
 
-- [x] Column
-- [x] Column 
-- [x] Column
-- [x] Column
-- [x] Column
-- [x] Column
-- [x] Column
-- [x] Column
-- [x] Column
-- [x] Column
-- [x] Column
+* Base 
+- [x] Model
+- [x] API
+- [x] Tracking
+- [x] Function
 
+* Action
+- [x] Link 
+- [x] Phone
+- [x] Email
+- [x] Page
+- [x] Position
+- [x] API
+- [x] Model
+- [x] Tracking
+- [x] Function
+- [x] Google Form
+
+* Block:
+- [x] Column
+- [x] Text 
+- [x] Button
+- [x] Image
+- [x] Video
+- [x] Input
+- [x] Textarea
+- [x] Checkbox
+- [x] Radio
+- [ ] Select
+- [ ] List 
+- [ ] Group Button 
+- [ ] Range
+- [ ] Slider
+- [ ] Go back
+- [ ] LightBox
+
+* Advance 
+- [ ] Template
+- [ ] Marketplace 
+- [ ] Multi Languages
+ 
 ### 4. Khái niệm về Platform BotUp:
 
 #### 4.1 Thành phần App (**Block**)
