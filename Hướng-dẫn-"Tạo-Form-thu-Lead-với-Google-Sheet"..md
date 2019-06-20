@@ -1,1 +1,14 @@
-Hướng dẫn "Tạo Form thu Lead với Google Sheet".
+# Hướng dẫn "Tạo Form thu Lead về Google Sheet".
+
+- Bước 1 : Tạo Form ở Google Form ( https://docs.google.com/forms/ )
+Ví dụ tạo Form gồm : `Họ Tên` , `Địa chỉ` , `Số điện thoại`
+
+Lưu ý : Google Form phải ở chế độ Public.
+
+- Bước 2 : Truy cập BotUp thiết kế Form.
+
+1.  Tạo Model 
+2.  Kéo thả các Block và chọn Model
+3.  Sao chép đường Link Google Form.
+
+
