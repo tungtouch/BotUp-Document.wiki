@@ -11,4 +11,4 @@
     -  Kéo thả các Block và chọn Model
     -  Sao chép đường Link Google Form.
 
-
+- Bước 3 : Kiểm tra dữ liệu nhập Form về Google Sheet.
