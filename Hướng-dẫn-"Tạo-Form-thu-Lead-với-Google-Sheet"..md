@@ -8,8 +8,8 @@
 
 - Bước 2 : Truy cập BotUp thiết kế Form.
 
-1.  Tạo Model 
-2.  Kéo thả các Block và chọn Model
-3.  Sao chép đường Link Google Form.
+    1.  Tạo Model 
+    2.  Kéo thả các Block và chọn Model
+    3.  Sao chép đường Link Google Form.
 
 
