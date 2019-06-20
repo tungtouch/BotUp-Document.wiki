@@ -1,6 +1,7 @@
 # Hướng dẫn "Tạo Form thu Lead về Google Sheet".
 
 - Bước 1 : Tạo Form ở Google Form ( https://docs.google.com/forms/ )
+
 Ví dụ tạo Form gồm : `Họ Tên` , `Địa chỉ` , `Số điện thoại`
 
 Lưu ý : Google Form phải ở chế độ Public.
