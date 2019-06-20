@@ -13,4 +13,4 @@
 
 - Bước 3 : Kiểm tra dữ liệu nhập Form về Google Sheet.
 
-Link Video : (Progress ...)
+Link Video : https://youtu.be/IWOo_IMcWsY
