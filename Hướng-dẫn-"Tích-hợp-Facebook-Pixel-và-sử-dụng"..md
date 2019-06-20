@@ -6,4 +6,4 @@
 
 - Bước 3 : Gán sự kiện.
 
-Link Video : (Progress ...)
+Link Video : https://youtu.be/YBR608m6Xgk
