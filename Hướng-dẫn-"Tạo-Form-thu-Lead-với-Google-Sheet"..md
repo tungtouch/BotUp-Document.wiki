@@ -2,9 +2,9 @@
 
 - Bước 1 : Tạo Form ở Google Form ( https://docs.google.com/forms/ )
 
-Ví dụ tạo Form gồm : `Họ Tên` , `Địa chỉ` , `Số điện thoại`
+    - Ví dụ tạo Form gồm : `Họ Tên` , `Địa chỉ` , `Số điện thoại`
 
-Lưu ý : Google Form phải ở chế độ Public.
+    - Lưu ý : Google Form phải ở chế độ Public.
 
 - Bước 2 : Truy cập BotUp thiết kế Form.
 
