@@ -15,9 +15,9 @@ Chào mừng bạn đến với BotUp.
 
 * 06/07 : Hoàn tất phiên bản 1.0 (Release). (Hoàn thiện các Bugs phát sinh, ra mắt Template với các giao diện được thiết kế sẵn, bổ sung các Blocks). Hỗ trợ đa ngôn ngữ (Tiếng việt, English)
 
-* 15/07 : Bổ sung một số chức năng cao cấp để hỗ trợ xây dựng ứng dụng chuyên nghiệp. Tích hợp Zalo tại Việt Nam.
+* 15/08 : Bổ sung một số chức năng cao cấp để hỗ trợ xây dựng ứng dụng chuyên nghiệp. Tích hợp Zalo tại Việt Nam.
 
-* 25/07 : Ra mắt Marketplace - BotUp Community (Creator/Developer), cùng cộng đồng xây dựng ứng dụng, giao diện...
+* 25/08 : Ra mắt Marketplace - BotUp Community (Creator/Developer), cùng cộng đồng xây dựng ứng dụng, giao diện...
 
 ### 3. Chức năng
 
